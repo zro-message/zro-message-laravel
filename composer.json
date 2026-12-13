@@ -1,0 +1,46 @@
+{
+    "name": "lucifer07/zro-message-laravel",
+    "description": "Production-grade Laravel Queue driver and native ZROv1 PHP SDK for zromessage, with drop-in migration support for vyuldashev/laravel-queue-rabbitmq.",
+    "type": "library",
+    "keywords": [
+        "laravel",
+        "queue",
+        "zromessage",
+        "message-broker",
+        "rabbitmq",
+        "low-latency",
+        "uuidv7"
+    ],
+    "license": "Apache-2.0",
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^10.0|^11.0|^12.0",
+        "illuminate/queue": "^10.0|^11.0|^12.0",
+        "illuminate/support": "^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ZroMessage\\Laravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ZroMessage\\Laravel\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ZroMessage\\Laravel\\ZroQueueServiceProvider"
+            ],
+            "aliases": {
+                "Zro": "ZroMessage\\Laravel\\Facades\\Zro"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
