@@ -1,6 +1,6 @@
 # zro-message-laravel
 
-Production-grade **Laravel Queue driver** & pure-PHP native `ZROv1` SDK for [**zromessage**](https://github.com/Lucifer07/zro-message) — designed for **zero-friction migration** from [`vyuldashev/laravel-queue-rabbitmq`](https://github.com/vyuldashev/laravel-queue-rabbitmq).
+Production-grade **Laravel Queue driver** & pure-PHP native `ZROv1` SDK for [**zromessage**](https://github.com/zro-message/zro-message) — designed for **zero-friction migration** from [`vyuldashev/laravel-queue-rabbitmq`](https://github.com/vyuldashev/laravel-queue-rabbitmq).
 
 - **Zero PHP C-extensions required** (pure PHP 8.2+ sockets + built-in `hash('crc32c')`, no `ext-amqp` or `ext-sockets` needed).
 - **Drop-in `vyuldashev/laravel-queue-rabbitmq` config compatibility**: reuses `hosts`, `queue`, `options.queue.exchange`, `options.ssl_options`, `after_commit`, and optional `ZRO_REPLACE_RABBITMQ_DRIVER=true` alias so existing `->onConnection('rabbitmq')` calls work without touching application code.
@@ -13,7 +13,7 @@ Production-grade **Laravel Queue driver** & pure-PHP native `ZROv1` SDK for [**z
 ## Installation
 
 ```bash
-composer require lucifer07/zro-message-laravel
+composer require zro-message/zro-message-laravel
 ```
 
 Laravel auto-discovers `ZroQueueServiceProvider` and the `Zro` facade automatically.
@@ -83,7 +83,7 @@ If your existing Laravel codebase already uses `vyuldashev/laravel-queue-rabbitm
 1. Install this package and remove `vyuldashev/laravel-queue-rabbitmq`:
    ```bash
    composer remove vyuldashev/laravel-queue-rabbitmq
-   composer require lucifer07/zro-message-laravel
+   composer require zro-message/zro-message-laravel
    ```
 2. Add one line to `.env`:
    ```dotenv

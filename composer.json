@@ -1,5 +1,5 @@
 {
-    "name": "lucifer07/zro-message-laravel",
+    "name": "zro-message/zro-message-laravel",
     "description": "Production-grade Laravel Queue driver and native ZROv1 PHP SDK for zromessage, with drop-in migration support for vyuldashev/laravel-queue-rabbitmq.",
     "type": "library",
     "keywords": [
